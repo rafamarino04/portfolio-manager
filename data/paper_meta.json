@@ -1,7 +1,7 @@
 {
   "equity_eur": 10000.0,
   "started_at": "2026-09-18T17:59:28",
-  "last_run_at": "2026-12-16T22:27:38",
+  "last_run_at": "2026-12-17T19:29:20",
   "config": {
     "horizon": "medio",
     "strategy": "breakout_eur",
